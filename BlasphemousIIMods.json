@@ -170,5 +170,15 @@
     "GithubRepo": "BlasII.BetterSaves",
     "PluginFile": "BetterSaves.dll",
     "Dependencies": [ "Modding API", "Cheat Console" ]
+  },
+  {
+    "Name": "Parkour Weapons",
+    "Author": "Arere800",
+    "Description": "Improves movement with weapons",
+    "InitialReleaseDate": "2026-12-16",
+    "GithubAuthor": "Arere800",
+    "GithubRepo": "BlasII.ParkourWeapons",
+    "PluginFile": "ParkourWeapons.dll",
+    "Dependencies": [ "Modding API" ]
   }
 ]
