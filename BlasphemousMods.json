@@ -311,5 +311,58 @@
     "GithubRepo": "Blasphemous.ForgivingSpikes",
     "PluginFile": "ForgivingSpikes.dll",
     "Dependencies": [ "Modding API", "Cheat Console" ]
+  },
+  {
+    "Name": "Cheat Console Extended",
+    "Author": "NewbieElton",
+    "Description": "Extends the in-game cheat console with customizable colors and fonts, safer command validation, and command suggestions.",
+    "InitialReleaseDate": "2026-11-10",
+    "GithubAuthor": "EltonZhang777",
+    "GithubRepo": "Blasphemous.CheatConsoleExtended",
+    "PluginFile": "CheatConsoleExtended.dll",
+    "RequiredDlls": [ "Blasphemous.NewbieEltonLibs.dll" ],
+    "Dependencies": [ "Modding API", "Cheat Console" ]
+  },
+  {
+    "Name": "Frame Rate Unlimiter",
+    "Author": "NewbieElton",
+    "Description": "Enables frame rate customization with fixed or variable FPS modes.",
+    "InitialReleaseDate": "2026-10-24",
+    "GithubAuthor": "EltonZhang777",
+    "GithubRepo": "Blasphemous.FrameRateUnlimiter",
+    "PluginFile": "FrameRateUnlimiter.dll",
+    "RequiredDlls": [ "Portable.System.ValueTuple.dll" ],
+    "Dependencies": [ "Modding API" ]
+  },
+  {
+    "Name": "Editor Mode",
+    "Author": "NewbieElton",
+    "Description": "Adds an in-game editor mode to tweak level layouts on the spot.",
+    "InitialReleaseDate": "2026-11-28",
+    "GithubAuthor": "EltonZhang777",
+    "GithubRepo": "Blasphemous.EditorMode",
+    "PluginFile": "EditorMode.dll",
+    "Dependencies": [ "Modding API", "Level Framework", "UI Framework" ]
+  },
+  {
+    "Name": "Level Framework Extended",
+    "Author": "NewbieElton",
+    "Description": "Extends the Level Framework with additional level object creators and framework support.",
+    "InitialReleaseDate": "2026-08-16",
+    "GithubAuthor": "EltonZhang777",
+    "GithubRepo": "Blasphemous.LevelFrameworkExtended",
+    "PluginFile": "LevelFrameworkExtended.dll",
+    "RequiredDlls": [ "Blasphemous.NewbieEltonLibs.dll" ],
+    "Dependencies": [ "Modding API", "Level Framework" ]
+  },
+  {
+    "Name": "Custom Backgrounds",
+    "Author": "NewbieElton",
+    "Description": "Allows creating custom static or animated backgrounds for menus and game screens.",
+    "InitialReleaseDate": "2025-03-16",
+    "GithubAuthor": "EltonZhang777",
+    "GithubRepo": "Blasphemous.CustomBackgrounds",
+    "PluginFile": "CustomBackgrounds.dll",
+    "Dependencies": [ "Modding API", "Cheat Console" ]
   }
 ]
